@@ -65,44 +65,30 @@ export default function HomePage() {
         {
           imageSrc: "http://img.b2bpic.net/free-photo/full-shot-polyamorous-people-with-laptop_23-2149246756.jpg",
           href: "#",
-          title: "Luxurious Rooms",
-          description: "Spacious and elegant accommodations",
         },
         {
           imageSrc: "http://img.b2bpic.net/free-photo/hammocks-spa-with-wooden-boxes_1203-1121.jpg",
           href: "#",
-          title: "Breathtaking Views",
-          description: "Infinity pool with stunning city vistas",
         },
         {
           imageSrc: "http://img.b2bpic.net/free-photo/woman-sauna-panoramic-view-scandinavian-style_169016-68894.jpg",
           href: "#",
-          title: "Rejuvenating Spa",
-          description: "Relax and unwind with world-class treatments",
         },
         {
           imageSrc: "http://img.b2bpic.net/free-photo/catering-buffet_74190-3791.jpg",
           href: "#",
-          title: "Gourmet Dining",
-          description: "Culinary delights for every palate",
         },
         {
           imageSrc: "http://img.b2bpic.net/free-photo/man-placing-weight-plates-bar_23-2148284927.jpg",
           href: "#",
-          title: "State-of-the-Art Gym",
-          description: "Stay fit with premium equipment",
         },
         {
           imageSrc: "http://img.b2bpic.net/free-photo/restaurant-hall-with-round-square-tables-some-chairs-plants_140725-8030.jpg",
           href: "#",
-          title: "Event & Meeting Spaces",
-          description: "Sophisticated venues for any occasion",
         },
         {
           imageSrc: "http://img.b2bpic.net/free-photo/empty-chairs-grass-field-mountains-nature_53876-23280.jpg",
           href: "#",
-          title: "Panoramic Views",
-          description: "Spectacular vistas from every window",
         },
       ]}
     />
